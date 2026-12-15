@@ -1,0 +1,15 @@
+{
+  "name": "api-testing-javascript-framework",
+  "version": "1.0.0",
+  "description": "API testing framework using JavaScript and Playwright Test with reusable helpers, assertions and GitHub Actions CI.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:users": "playwright test tests/users.spec.js",
+    "test:posts": "playwright test tests/posts.spec.js",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
