@@ -49,6 +49,11 @@ No browser download is required because these are API tests.
 
 GitHub Actions installs Node.js and dependencies, then runs `npm test` on every push and pull request to `main`.
 
+## Live test report
+
+Latest API HTML report (tests run against the JSONPlaceholder test API), published to GitHub Pages on every push to `main`: https://saikumar-perumalla.github.io/api-testing-javascript-framework/
+
+
 ## Future improvements
 
 - Add PUT/PATCH/DELETE tests
