@@ -1,0 +1,26 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Playwright artifacts
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Environment
+.env
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+
+
+
+
+
+
+
+
+
+
